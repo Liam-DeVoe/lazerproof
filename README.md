@@ -2,6 +2,8 @@
 
 Formally verified score processor for osu!(lazer).
 
+lazerproof is a score processor that is guaranteed to return the same results (300s, 100s, 50s, misses, sliderbreaks, combo, pp) as lazer.
+
 tldr: lazer <---fuzz test--> lean model <---prove---> rust processor
 
 We 100% confidence the rust processor is equivalent to the lean model, and very high (but not 100%) confidence the lean model is equivalent to lazer.
